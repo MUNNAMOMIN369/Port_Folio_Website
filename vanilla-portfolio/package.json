@@ -1,0 +1,33 @@
+{
+  "name": "sameer-momin-portfolio",
+  "version": "1.0.0",
+  "description": "Professional portfolio website for Sameer Momin - Full Stack Web Developer",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server -p 8000 -o",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "echo 'Use Netlify or Vercel CLI for deployment'"
+  },
+  "keywords": [
+    "portfolio",
+    "web-developer",
+    "full-stack",
+    "MERN",
+    "react",
+    "nodejs",
+    "glassmorphism",
+    "responsive"
+  ],
+  "author": "Sameer Momin <sameermomin8004@gmail.com>",
+  "license": "MIT",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/sameer-momin/portfolio.git"
+  },
+  "bugs": {
+    "url": "https://github.com/sameer-momin/portfolio/issues"
+  },
+  "homepage": "https://github.com/sameer-momin/portfolio#readme"
+}

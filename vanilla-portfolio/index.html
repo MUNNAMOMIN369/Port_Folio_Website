@@ -1,0 +1,735 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Meta Tags -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Sameer Momin - Full Stack Web Developer | MERN Stack Developer | Portfolio Showcase">
+    <meta name="keywords" content="Full Stack Developer, MERN, React, Node.js, Portfolio, Web Development">
+    <meta name="author" content="Sameer Momin">
+    <meta name="theme-color" content="#1a1a2e">
+    <meta name="og:title" content="Sameer Momin - Full Stack Web Developer">
+    <meta name="og:description" content="Professional portfolio of Sameer Momin, Full Stack Web Developer specializing in MERN stack">
+    <meta name="og:type" content="website">
+    
+    <title>Sameer Momin | Full Stack Web Developer Portfolio</title>
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Playfair+Display:wght@700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='50' font-size='50' font-weight='bold' fill='%236366f1' font-family='Arial'>SM</text></svg>">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="animated-bg"></div>
+    
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+    
+    <!-- Scroll Progress Indicator -->
+    <div class="scroll-progress"></div>
+    
+    <!-- Page Loader -->
+    <div class="page-loader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <p>Loading Portfolio</p>
+        </div>
+    </div>
+    
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <!-- Logo -->
+            <div class="nav-logo">
+                <a href="#home" class="logo-text">
+                    <span class="logo-bracket">&lt;</span>SM<span class="logo-bracket">/&gt;</span>
+                </a>
+            </div>
+            
+            <!-- Nav Links -->
+            <ul class="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link">Home</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link">About</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#skills" class="nav-link">Skills</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link">Projects</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#internship" class="nav-link">Experience</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#certificates" class="nav-link">Certificates</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#achievements" class="nav-link">Achievements</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link">Contact</a>
+                </li>
+            </ul>
+            
+            <!-- Theme Toggle & Mobile Menu -->
+            <div class="nav-right">
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark/light mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Main Content -->
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <!-- Animated Text -->
+                <div class="hero-text">
+                    <div class="greeting">Hey, welcome to my portfolio</div>
+                    <h1 class="hero-title">
+                        <span class="name-gradient">Sameer Momin</span>
+                    </h1>
+                    <p class="hero-tagline">Full Stack Web Developer | MERN Stack Developer | Problem Solver</p>
+                    <p class="hero-intro">
+                        Passionate Computer Science student building scalable web applications and impactful digital solutions. 
+                        I specialize in modern web technologies and love turning ideas into reality.
+                    </p>
+                </div>
+                
+                <!-- CTA Buttons -->
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Contact Me</span>
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="assets/resume.pdf" class="btn btn-tertiary" download>
+                        <span>Download Resume</span>
+                        <i class="fas fa-download"></i>
+                    </a>
+                </div>
+                
+                <!-- Social Icons -->
+                <div class="social-icons">
+                    <a href="https://linkedin.com/in/sameer-momin" target="_blank" class="social-icon" title="LinkedIn">
+                        <i class="fab fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://github.com/sameer-momin" target="_blank" class="social-icon" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                    <a href="mailto:sameermomin8004@gmail.com" class="social-icon" title="Email">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+917019964008" class="social-icon" title="Phone">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Floating Tech Icons -->
+            <div class="floating-icons">
+                <div class="float-icon" style="--delay: 0s">
+                    <i class="fab fa-react"></i>
+                </div>
+                <div class="float-icon" style="--delay: 1s">
+                    <i class="fab fa-node-js"></i>
+                </div>
+                <div class="float-icon" style="--delay: 2s">
+                    <i class="fab fa-js-square"></i>
+                </div>
+                <div class="float-icon" style="--delay: 3s">
+                    <i class="fab fa-html5"></i>
+                </div>
+                <div class="float-icon" style="--delay: 4s">
+                    <i class="fab fa-css3-alt"></i>
+                </div>
+                <div class="float-icon" style="--delay: 5s">
+                    <i class="fab fa-git-alt"></i>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== ABOUT SECTION ==================== -->
+        <section id="about" class="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>About Me</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="about-content">
+                    <div class="about-text">
+                        <p class="about-intro">
+                            I'm a dedicated computer science student and full-stack web developer with a passion for creating 
+                            intuitive and powerful web applications. My journey in tech started with a strong foundation in 
+                            electrical engineering, which taught me problem-solving and attention to detail.
+                        </p>
+                        
+                        <div class="education">
+                            <h3>Education</h3>
+                            <div class="edu-item">
+                                <div class="edu-header">
+                                    <h4>B.E. Computer Science & Engineering</h4>
+                                    <span class="edu-date">2023 – Current</span>
+                                </div>
+                                <p>New Horizon College of Engineering, Bengaluru</p>
+                            </div>
+                            
+                            <div class="edu-item">
+                                <div class="edu-header">
+                                    <h4>Diploma in Electrical & Electronics Engineering</h4>
+                                    <span class="edu-date">91.20%</span>
+                                </div>
+                                <p>Completed with distinction</p>
+                            </div>
+                            
+                            <div class="edu-item">
+                                <div class="edu-header">
+                                    <h4>SSLC</h4>
+                                    <span class="edu-date">73.44%</span>
+                                </div>
+                                <p>Foundation year completed</p>
+                            </div>
+                        </div>
+                        
+                        <div class="career-objective">
+                            <h3>Career Objective</h3>
+                            <p>
+                                To secure a challenging role in Computer Science where I can apply my web development 
+                                and problem-solving skills to build impactful solutions and grow as a valuable asset.
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <div class="stat-number">5+</div>
+                            <div class="stat-label">Projects</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">12+</div>
+                            <div class="stat-label">Technologies</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">2+</div>
+                            <div class="stat-label">Years Experience</div>
+                        </div>
+                        <div class="stat-card">
+                            <div class="stat-number">100%</div>
+                            <div class="stat-label">Dedication</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== SKILLS SECTION ==================== -->
+        <section id="skills" class="skills">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Skills & Technologies</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="skills-grid">
+                    <!-- Programming Languages -->
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-code"></i> Programming
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">C</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">C++</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Go</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Full Stack -->
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-layer-group"></i> Full Stack
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">HTML</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">CSS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">JavaScript</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">React.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Node.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">Express.js</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">MongoDB</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 82%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">MySQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">PostgreSQL</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 78%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Tools -->
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-tools"></i> Tools & DevOps
+                        </h3>
+                        <div class="skills-list">
+                            <div class="skill-item">
+                                <span class="skill-name">GitHub</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">VS Code</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <span class="skill-name">DBMS</span>
+                                <div class="skill-bar">
+                                    <div class="skill-progress" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Soft Skills -->
+                    <div class="skill-category">
+                        <h3 class="category-title">
+                            <i class="fas fa-star"></i> Soft Skills
+                        </h3>
+                        <div class="soft-skills">
+                            <span class="soft-skill-badge">Problem Solving</span>
+                            <span class="soft-skill-badge">Leadership</span>
+                            <span class="soft-skill-badge">Time Management</span>
+                            <span class="soft-skill-badge">Teamwork</span>
+                            <span class="soft-skill-badge">Adaptability</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== PROJECTS SECTION ==================== -->
+        <section id="projects" class="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Featured Projects</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-book-open"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">E-Learning Platform</h3>
+                            <p class="project-description">
+                                A comprehensive online learning platform with course enrollment, interactive quizzes, 
+                                progress tracking, secure payment integration, and robust authentication.
+                            </p>
+                            <div class="project-features">
+                                <span class="feature-tag">Course Enrollment</span>
+                                <span class="feature-tag">Quizzes</span>
+                                <span class="feature-tag">Progress Tracking</span>
+                                <span class="feature-tag">Payments</span>
+                                <span class="feature-tag">Secure Auth</span>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-tag">Django</span>
+                                <span class="tech-tag">HTML/CSS</span>
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sameer-momin" target="_blank" class="project-btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-shopping-cart"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Local Store E-Commerce</h3>
+                            <p class="project-description">
+                                Full-stack MERN application for local store with product listings, shopping cart, 
+                                REST APIs, order management, and responsive design.
+                            </p>
+                            <div class="project-features">
+                                <span class="feature-tag">Product Listings</span>
+                                <span class="feature-tag">Shopping Cart</span>
+                                <span class="feature-tag">REST APIs</span>
+                                <span class="feature-tag">Order Handling</span>
+                                <span class="feature-tag">Responsive</span>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sameer-momin" target="_blank" class="project-btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-image">
+                            <div class="project-placeholder">
+                                <i class="fas fa-map-location-dot"></i>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <h3 class="project-title">Smart Travel & Expense Planner</h3>
+                            <p class="project-description">
+                                Intelligent travel planning application with automated itineraries, real-time expense tracking, 
+                                route suggestions, and cost estimation using Google Maps API.
+                            </p>
+                            <div class="project-features">
+                                <span class="feature-tag">Auto Itinerary</span>
+                                <span class="feature-tag">Expense Tracking</span>
+                                <span class="feature-tag">Route Suggestions</span>
+                                <span class="feature-tag">Cost Estimation</span>
+                                <span class="feature-tag">Maps Integration</span>
+                            </div>
+                            <div class="project-tech">
+                                <span class="tech-tag">React.js</span>
+                                <span class="tech-tag">Node.js</span>
+                                <span class="tech-tag">MongoDB</span>
+                                <span class="tech-tag">Google Maps API</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="#" class="project-btn">
+                                    <i class="fas fa-globe"></i> Live Demo
+                                </a>
+                                <a href="https://github.com/sameer-momin" target="_blank" class="project-btn">
+                                    <i class="fab fa-github"></i> GitHub
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== EXPERIENCE SECTION ==================== -->
+        <section id="internship" class="experience">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Experience & Internship</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="experience-timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-header">
+                                <h3>Full Stack Web Development Intern</h3>
+                                <span class="timeline-date">Nov 2025 – Dec 2025</span>
+                            </div>
+                            <p class="timeline-company">Prodigy InfoTech</p>
+                            <p class="timeline-description">
+                                Gained practical experience in full-stack web development through various real-world projects.
+                            </p>
+                            <div class="timeline-tasks">
+                                <ul>
+                                    <li>Developed authentication systems with JWT tokens</li>
+                                    <li>Built CRUD applications with modern frameworks</li>
+                                    <li>Implemented real-time chat features using WebSockets</li>
+                                    <li>Created e-commerce functionality and features</li>
+                                    <li>Developed social media features</li>
+                                    <li>Designed and deployed REST APIs</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== CERTIFICATES SECTION ==================== -->
+        <section id="certificates" class="certificates">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Certificates & Achievements</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="certificates-grid">
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-cloud"></i>
+                        </div>
+                        <h3>IBM Skill Build</h3>
+                        <p>Journey to Cloud</p>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-brain"></i>
+                        </div>
+                        <h3>Machine Learning</h3>
+                        <p>using Python – Place Mantra</p>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-robot"></i>
+                        </div>
+                        <h3>AI Tools Workshop</h3>
+                        <p>B10X</p>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-shield"></i>
+                        </div>
+                        <h3>Cybersecurity Workshop</h3>
+                        <p>The Tech Unique Academy</p>
+                    </div>
+                    
+                    <div class="certificate-card">
+                        <div class="certificate-icon">
+                            <i class="fas fa-code"></i>
+                        </div>
+                        <h3>Full Stack Internship</h3>
+                        <p>Prodigy InfoTech</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== ACHIEVEMENTS SECTION ==================== -->
+        <section id="achievements" class="achievements">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Notable Achievements</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="achievements-grid">
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-medal"></i>
+                        </div>
+                        <h3>Science Exhibition Winner</h3>
+                        <p>District-level Science Exhibition Winner</p>
+                        <span class="achievement-year">2023</span>
+                    </div>
+                    
+                    <div class="achievement-card">
+                        <div class="achievement-icon">
+                            <i class="fas fa-trophy"></i>
+                        </div>
+                        <h3>Athletic Excellence</h3>
+                        <p>First Position - Javelin Throw</p>
+                        <span class="achievement-year">2024</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- ==================== CONTACT SECTION ==================== -->
+        <section id="contact" class="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <h2>Get In Touch</h2>
+                    <div class="header-underline"></div>
+                </div>
+                
+                <div class="contact-wrapper">
+                    <!-- Contact Information -->
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Phone</h4>
+                                <a href="tel:+917019964008">+91 7019964008</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>Email</h4>
+                                <a href="mailto:sameermomin8004@gmail.com">sameermomin8004@gmail.com</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-linkedin-in"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>LinkedIn</h4>
+                                <a href="https://linkedin.com/in/sameer-momin" target="_blank">linkedin.com/in/sameer-momin</a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <i class="fab fa-github"></i>
+                            </div>
+                            <div class="contact-detail">
+                                <h4>GitHub</h4>
+                                <a href="https://github.com/sameer-momin" target="_blank">github.com/sameer-momin</a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" placeholder="Your Name" required>
+                            <span class="form-error" id="nameError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="email" id="email" placeholder="Your Email" required>
+                            <span class="form-error" id="emailError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <input type="text" id="subject" placeholder="Subject" required>
+                            <span class="form-error" id="subjectError"></span>
+                        </div>
+                        
+                        <div class="form-group">
+                            <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+                            <span class="form-error" id="messageError"></span>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit">
+                            <span>Send Message</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2024 Sameer Momin. All rights reserved.</p>
+            <p>Designed & Built with <i class="fas fa-heart"></i> using HTML, CSS & JavaScript</p>
+            
+            <!-- Back to Top Button -->
+            <button class="back-to-top" id="backToTop" title="Back to top">
+                <i class="fas fa-chevron-up"></i>
+            </button>
+        </div>
+    </footer>
+    
+    <!-- Scripts -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/TextPlugin.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
